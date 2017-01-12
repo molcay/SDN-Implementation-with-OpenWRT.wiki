@@ -11,9 +11,12 @@ In this implementation we use **Ubuntu 14.04** as OS.
 [This page](https://github.com/molcay/SDN-Implementation-with-OpenWRT/wiki/First-Tutorial's-Steps) contains first tutorial steps, and [this page](https://github.com/molcay/SDN-Implementation-with-OpenWRT/wiki/Second-Tutorial's-Steps) contains second tutorial steps.
 
 ---
-[Muhammed Olcay TERCANLI] (https://github.com/molcay)
+
+[Muhammed Olcay TERCANLI] (https://github.com/molcay) <br>
 [Tolga KACUR] ()
+
 ---
-[Muğla Sıtkı Koçman University](http://mu.edu.tr/)
-[Computer Engineering Deparment](http://bilmuh.mu.edu.tr/)
-[NetSecLab Network Labratory](http://netseclab.mu.edu.tr/)
+
+[Muğla Sıtkı Koçman University](http://mu.edu.tr/) <br>
+[Computer Engineering Deparment](http://bilmuh.mu.edu.tr/) <br>
+[NetSecLab Network Labratory](http://netseclab.mu.edu.tr/) <br>
