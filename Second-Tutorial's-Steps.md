@@ -28,11 +28,12 @@ feature:install odl-dlux-core odl-dlux-node odl-dlux-yangui odl-dlux-yangvisuali
 
 
 * After that, you need to configure `OpenFlow` and to do that you need to install `Open vSwitch` on `OpenWRT`.
-> you can install Open vSwitch via GUI of `OpenWRT` (visit http://192.168.1.1)
+	
+	> you can install Open vSwitch via GUI of `OpenWRT` (visit http://192.168.1.1)
 
-or
+	or
 
-> you can install `Open vSwitch` via console of `OpenWRT` (telnet 192.168.1.1) and type `opkg update && opkg install openvswitch`
+	> you can install `Open vSwitch` via console of `OpenWRT` (telnet 192.168.1.1) and type `opkg update && opkg install openvswitch`
 
 * After the installation of `Open VSwitch` has done you need to configure two files: `/etc/config/network` and `/etc/config/firewall`.
 
