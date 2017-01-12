@@ -1,5 +1,7 @@
 First Tutorial
 
+This page contains some correction of [this page](https://github.com/Farzaneh1363/OpenFlow-for-OpenWRT-OpenFlow-wireless-network-/wiki)
+
 To compile the firmware (OpenWRT) from source 
 
 * To install complite dependencies
