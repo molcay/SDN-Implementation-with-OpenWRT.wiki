@@ -1,4 +1,4 @@
-First Tutorial
+# First Tutorial
 
 This page contains some correction of [this page](https://github.com/Farzaneh1363/OpenFlow-for-OpenWRT-OpenFlow-wireless-network-/wiki)
 
@@ -26,7 +26,7 @@ sudo apt-get install subversion mercurial
 ```
 git clone https://git.openwrt.org/openwrt.git
 ```
-* It download the source under `openwrt` folder
+> It download the source under `openwrt` folder
 
 * Update and install feeds
 ```
@@ -39,9 +39,8 @@ cd openwrt
 ```
 make menuconfig
 ```
-
-select 'Target System': Atheros AR7xxx/Ar9xxx <br>
-select 'Target Profile': TP-LINK TL-WR1043ND
+>select 'Target System': Atheros AR7xxx/Ar9xxx <br>
+>select 'Target Profile': TP-LINK TL-WR1043ND
 ``` 
 make prereq
 ```
