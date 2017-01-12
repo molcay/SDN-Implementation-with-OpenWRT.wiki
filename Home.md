@@ -10,6 +10,10 @@ In this implementation we use **Ubuntu 14.04** as OS.
 
 [This page](https://github.com/molcay/SDN-Implementation-with-OpenWRT/wiki/First-Tutorial's-Steps) contains first tutorial steps, and [this page](https://github.com/molcay/SDN-Implementation-with-OpenWRT/wiki/Second-Tutorial's-Steps) contains second tutorial steps.
 
+You can reach related wiki post under NetSecLab with [this link](http://wiki.netseclab.mu.edu.tr/index.php?title=Software-Defined_Network_and_Implementation).
+
+You can reach related report with [this link]().
+
 ---
 
 [Muhammed Olcay TERCANLI] (https://github.com/molcay) <br>
