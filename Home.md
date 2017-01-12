@@ -12,7 +12,7 @@ In this implementation we use **Ubuntu 14.04** as OS.
 
 You can reach related wiki post under NetSecLab with [this link](http://wiki.netseclab.mu.edu.tr/index.php?title=Software-Defined_Network_and_Implementation).
 
-You can reach related report with [this link]().
+You can reach related report with [this link](http://wiki.netseclab.mu.edu.tr/images/b/ba/Ceng4541_Report_MuhammedOlcayTERCANLI_TolgaKACUR.pdf).
 
 ---
 
